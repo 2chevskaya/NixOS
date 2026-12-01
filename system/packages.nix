@@ -78,6 +78,7 @@
     htop
     btop
     eza
+    libnotify
 
     # common
     ponysay
@@ -90,10 +91,12 @@
     corrupter
     zip
     unzip
+    parted
 
     (wrapOBS {
       plugins = with pkgs.obs-studio-plugins; [
         wlrobs
+        obs-backgroundremoval
         obs-pipewire-audio-capture
         obs-vaapi
         input-overlay

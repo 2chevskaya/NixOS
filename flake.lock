@@ -114,11 +114,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1794495034,
-        "narHash": "sha256-QG/HY0t5t3sfT2ozW/Ikis5Klqf0X4nfTuLvFaBpNno=",
-        "rev": "2074cc672349f14240fb7ea90d509e0b643e9dd4",
+        "lastModified": 1796020869,
+        "narHash": "sha256-cz+smfRvoExHTYYbJfw+1pm6BcXZlK5redY2ukHI77g=",
+        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1118975.2074cc672349/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133038.7687e73ff439/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -156,17 +156,17 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1794641980,
-        "narHash": "sha256-jfJzFfVl2ZUsPckKA9Qxtvahpj8MQXUlpfQ7KvPBpno=",
-        "owner": "Maksim-Sebelev",
+        "lastModified": 1796116369,
+        "narHash": "sha256-08VpqAsufPX1DdkoSiq7T9GlIrp+g/9PqLfIX9nVjWE=",
+        "owner": "2chevskaya",
         "repo": "scripts",
-        "rev": "37c69056d3afa5c907d218fa37ebfac53d1a61a7",
+        "rev": "bfc113b66ae62f00f89e737f7c935b201390d05f",
         "type": "github"
       },
       "original": {
-        "owner": "Maksim-Sebelev",
+        "owner": "2chevskaya",
         "repo": "scripts",
-        "rev": "37c69056d3afa5c907d218fa37ebfac53d1a61a7",
+        "rev": "bfc113b66ae62f00f89e737f7c935b201390d05f",
         "type": "github"
       }
     },
