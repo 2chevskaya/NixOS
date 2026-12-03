@@ -88,6 +88,7 @@
     ags
     ydotool
     swaybg
+    mpvpaper
     corrupter
     zip
     unzip
