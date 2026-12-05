@@ -16,6 +16,7 @@
     # programming
     git
     git-lfs
+    git-filter-repo
     kitty
     cmake
     gnumake
