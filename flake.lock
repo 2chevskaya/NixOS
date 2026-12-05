@@ -114,11 +114,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796020869,
-        "narHash": "sha256-cz+smfRvoExHTYYbJfw+1pm6BcXZlK5redY2ukHI77g=",
-        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
+        "lastModified": 1796090349,
+        "narHash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI=",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133038.7687e73ff439/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -156,17 +156,17 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796123283,
-        "narHash": "sha256-ZjSlwunVPlqBUpFANH0hHoIAbADI1i+keFP3exei/qc=",
+        "lastModified": 1796336589,
+        "narHash": "sha256-8YFXPLSM4WNzTylu7MkSSIUcNS7ZDZqbqpsD5F4BqsQ=",
         "owner": "2chevskaya",
         "repo": "scripts",
-        "rev": "4f49839394842fbbcd16c39898212ab6eda1e898",
+        "rev": "c090fa38c7278599aaf87dc11362b01f7f91964d",
         "type": "github"
       },
       "original": {
         "owner": "2chevskaya",
         "repo": "scripts",
-        "rev": "4f49839394842fbbcd16c39898212ab6eda1e898",
+        "rev": "c090fa38c7278599aaf87dc11362b01f7f91964d",
         "type": "github"
       }
     },

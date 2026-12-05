@@ -51,6 +51,7 @@
     ffmpeg
     mat2
     libreoffice
+    glslviewer
 
     # network
     firefox
