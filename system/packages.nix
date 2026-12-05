@@ -15,6 +15,7 @@
 
     # programming
     git
+    git-lfs
     kitty
     cmake
     gnumake
