@@ -12,6 +12,10 @@
     };
     scripts.url = "github:2chevskaya/scripts/9be55aeb85e9343b35da6e56edc7d3642d9bba0b";
     kwybars.url = "github:naurissteins/Kwybars";
+    gslapper = {
+      url = "github:Nomadcxx/gSlapper";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -103,6 +107,7 @@
           home-manager.nixosModules.home-manager
           {
             home-manager.extraSpecialArgs = { inherit inputs; };
+
             home-manager.users.ananasik = { pkgs, lib, ... }: {
               imports = [
                 ./home/desktop-entries.nix
@@ -112,6 +117,7 @@
                 stow
                 inputs.scripts.packages.${pkgs.stdenv.hostPlatform.system}.default
                 inputs.ags.packages.${pkgs.stdenv.hostPlatform.system}.agsFull
+                inputs.gslapper.packages.${pkgs.stdenv.hostPlatform.system}.gslapper 
               ];
 
               # do not save old states
