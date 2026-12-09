@@ -1,6 +1,6 @@
 { ... }:
 {
-  networking.hostName = "nixos";
+  networking.hostName = "2chevskaya";
   networking.networkmanager.enable = true;
 
   # vpn
