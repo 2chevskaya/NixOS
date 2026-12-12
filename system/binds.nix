@@ -12,6 +12,8 @@
           j = "down";
           k = "up";
           l = "right";
+          b = "backspace";
+          d = "delete";
         };
 
         "alt+shift" = {
