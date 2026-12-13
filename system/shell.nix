@@ -34,7 +34,6 @@
     shellAliases = {
       ls = "ls -a --color=auto";
       cp = "cp -i";
-      s = "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle; mpc stop; systemctl suspend; lock-screen";
       rmb = "rm -rf build";
       cdb = "cd build";
       hpe = "echo $?";
@@ -47,15 +46,15 @@
       e = "eza -a";
       pony-is-watching-you = "ponysay --pony rainbowdash \"че зыришь, глаза пузыришь\"";
       shx = "sudo -E hx --config \"$HOME/.config/helix/config.toml\"";
-      cbc = "wl-copy";
-      cbp = "wl-paste";
       reload-shojiwm = "ydotool key 125:1 42:1 19:1 19:0 42:0 125:0";
       tree="tree -I \".git\"";
-      iwyu="include-what-you-use";
-
       rebuild = "sudo nixos-rebuild switch --flake \"/etc/nixos#ananasik\"";
       test-rebuild = "sudo nixos-rebuild test --flake \"/etc/nixos#ananasik\"";
       flake-update = "sudo nix flake update";
+      s = "wpctl set-mute @DEFAULT_AUDIO_SINK@ 1; mpc stop; systemctl suspend; lock-screen";
+      reboot="mpc stop; wpctl set-mute @DEFAULT_AUDIO_SINK@ 1; reboot";
+      cbc = "wl-copy";
+      cbp = "wl-paste";
     };
   
     promptInit = ''

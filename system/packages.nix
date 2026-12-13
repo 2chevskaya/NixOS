@@ -27,7 +27,6 @@
     helix
     yazi
     tree
-    include-what-you-use
     ripgrep
     cloc
     cmake-language-server

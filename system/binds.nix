@@ -13,7 +13,7 @@
           k = "up";
           l = "right";
           b = "backspace";
-          d = "delete";
+          s = "delete";
         };
 
         "alt+shift" = {
