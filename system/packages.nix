@@ -62,7 +62,7 @@
     yt-dlp
     wget
     curl
-    telegram-desktop
+    ayugram-desktop
     discord-ptb
     bandwhich
 
