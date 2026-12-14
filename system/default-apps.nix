@@ -9,5 +9,6 @@
     "image/tiff" = "imv-dir.desktop";
     "image/webp" = "imv-dir.desktop";
     "image/svg+xml" = "imv-dir.desktop";
+    "application/pdf" = "firefox.desktop";
   };
 }
