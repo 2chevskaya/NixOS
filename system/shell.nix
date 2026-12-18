@@ -34,6 +34,7 @@
     shellAliases = {
       ls = "ls -a --color=auto";
       cp = "cp -i";
+      mv = "mv -i";
       rmb = "rm -rf build";
       cdb = "cd build";
       hpe = "echo $?";
