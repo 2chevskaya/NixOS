@@ -38,6 +38,7 @@
     python3
     nixd
     nixfmt
+    glow
 
     # media
     kdePackages.dolphin
