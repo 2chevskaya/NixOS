@@ -53,6 +53,7 @@
     ncmpcpp
     ffmpeg
     mat2
+    exiftool
     glslviewer
 
     # network
