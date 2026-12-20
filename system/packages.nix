@@ -25,6 +25,7 @@
     llvmPackages_22.clang-tools
     boost
     helix
+    vim
     vscode
     yazi
     tree
