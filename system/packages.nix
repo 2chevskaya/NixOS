@@ -1,4 +1,7 @@
 { pkgs, shoji-bar-2, ... }:
+let
+  llvm = pkgs.llvmPackages_23;
+in
 {
   environment.systemPackages = with pkgs; [
     # shell
@@ -21,8 +24,12 @@
     cmake
     gnumake
     ninja
-    clang_22
-    llvmPackages_22.clang-tools
+    llvm.llvm
+    llvm.clang
+    llvm.clang-tools
+    gdb
+    ccache
+    graphviz
     boost
     helix
     vim
