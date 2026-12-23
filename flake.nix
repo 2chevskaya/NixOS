@@ -10,7 +10,7 @@
       url = "github:aylur/ags";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    scripts.url = "github:2chevskaya/scripts/13beec869e64504a8e9ec9ea8a2090427f461ab2";
+    scripts.url = "github:2chevskaya/scripts/f95ae3a259b08ccb7413d8de7467efc3aad1e762";
     kwybars.url = "github:naurissteins/Kwybars";
     gslapper = {
       url = "github:Nomadcxx/gSlapper";
