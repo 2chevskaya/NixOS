@@ -45,6 +45,7 @@
       format-from-build = "clang-format-23 -i $(get-sources-from-build)";
       z = "yazi";
       e = "eza -a";
+      ff = "fastfetch --logo nixos_old";
       pony-is-watching-you = "ponysay --pony rainbowdash \"че зыришь, глаза пузыришь\"";
       shx = "sudo -E hx --config \"$HOME/.config/helix/config.toml\"";
       reload-shojiwm = "ydotool key 125:1 42:1 19:1 19:0 42:0 125:0";
